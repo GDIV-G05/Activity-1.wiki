@@ -5,5 +5,6 @@ table
 |Sr.no|Name|Address|Hobbies/interests|Other|photo|
 |-----|----|-------|-----------------|-----|-----|
 |1.|Harsh Ambewadkar|Shastri Nagar Belgaum|Singing|Studying at KLE|![1641888863310](https://user-images.githubusercontent.com/97503862/149167301-3a085b6b-a529-434d-a898-329e185b749f.jpg)|
-|2.|Siddhant Majale|Tilakwadi Belgaum|Playing Guitar|||
-|3.|Laxmi MS|Ashraya Badavane Gokak|Drawing|
+|2.|Siddhant Majale|Tilakwadi Belgaum|Playing Guitar||![InShot_20211016_215129094](https://user-images.githubusercontent.com/97503862/149170492-2d5a212b-4fa6-44dc-884c-c2ba564a7c25.jpg)||
+|3.|Laxmi MS|Ashraya Badavane Gokak|Drawing||![IMG_20211218_115537](https://user-images.githubusercontent.com/97503862/149170730-5f292323-4862-4482-909f-ddaabffd4e41.jpg)|
+|4.|Harish Tippeswami||||
